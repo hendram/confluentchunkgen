@@ -1,0 +1,19 @@
+{
+  "type": "record",
+  "name": "corporate",
+  "namespace": "backendtopuppeteersvc",
+  "fields": [
+    {
+      "name": "query",
+      "type": {
+        "type": "record",
+        "name": "corporatewrapped",
+        "fields": [
+          { "name": "corporate", "type": "string" },
+          { "name": "topic", "type": "string" }
+        ]
+      },
+      "default": { "corporate": "", "topic": "" }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "searched",
+  "namespace": "backendtopuppeteersvc",
+  "fields": [
+    {"name": "searched", "type": "string"},
+    {"name": "searchEngine", "type": "string"}
+  ]
+}

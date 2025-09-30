@@ -1,0 +1,8 @@
+{
+  "type": "record",
+  "name": "onlyforsite",
+  "namespace": "backendtopuppeteersvc",
+  "fields": [
+    {"name": "onlyforsite", "type": {"type": "array", "items": "string"}}
+  ]
+}
